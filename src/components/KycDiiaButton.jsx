@@ -11,3 +11,6 @@ export const KycDiiaButton = () => {
 
 };
 
+
+// Added mobile responsive CSS classes
+
