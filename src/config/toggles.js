@@ -1,7 +1,7 @@
 
 export const features = {
 
-    kycDiia: false,
+    kycDiia: true,
 
     newPaymentGateway: false
 
